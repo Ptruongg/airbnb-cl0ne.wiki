@@ -1,4 +1,5 @@
-``` session: {},
+``` 
+session: {},
 spots: {
     spotId: {
         spotData,
