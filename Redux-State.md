@@ -1,4 +1,4 @@
-session: {},
+``` session: {},
 spots: {
     spotId: {
         spotData,
@@ -20,3 +20,4 @@ reviews: {
     },
     optionalOrderedList: []
 }
+```
