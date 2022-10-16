@@ -1,2 +1,2 @@
-*Spots
-*Reviews
+* Spots
+* Reviews
